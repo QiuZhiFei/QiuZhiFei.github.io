@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support - Decibel Pro</title>
+  <meta name="description" content="Support for Decibel Pro on iPhone, including microphone permissions, sound-level differences, background measurement, local recordings, camera access, calibration, and contact details.">
+  <link rel="canonical" href="https://qiuzhifei.github.io/decibel-pro/support/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f3ed;
+      --surface: #ffffff;
+      --text: #17191b;
+      --muted: #666866;
+      --line: #d8d7d2;
+      --ink: #02070c;
+      --teal: #008993;
+      --teal-strong: #006b73;
+      --yellow: #f2ae00;
+      --red: #df321f;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --surface: #191e22;
+        --text: #f4f0e7;
+        --muted: #b5b3ad;
+        --line: #34393d;
+        --teal: #2db5bc;
+        --teal-strong: #65d2d6;
+        --yellow: #ffc43d;
+        --red: #ff634e;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    a { color: var(--teal-strong); }
+
+    .site-header {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      background: var(--ink);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: min(980px, 100%);
+      min-height: 64px;
+      margin: 0 auto;
+      padding: 0 24px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #ffffff;
+      font-weight: 750;
+      text-decoration: none;
+    }
+
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.72);
+      text-decoration: none;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible { color: #ffffff; }
+
+    main {
+      width: min(980px, 100%);
+      margin: 0 auto;
+      padding: 54px 24px 72px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 96px minmax(0, 1fr);
+      gap: 24px;
+      align-items: center;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero img {
+      width: 96px;
+      height: 96px;
+      border-radius: 20px;
+      box-shadow: 0 14px 30px rgba(2, 7, 12, 0.22);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(2.4rem, 7vw, 4.6rem);
+      line-height: 1;
+      letter-spacing: 0;
+    }
+
+    .summary {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.06rem;
+    }
+
+    .quick-links {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 28px 0 42px;
+    }
+
+    .quick-link {
+      min-height: 128px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--surface);
+      text-decoration: none;
+    }
+
+    .quick-link strong {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--text);
+    }
+
+    .quick-link span {
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    section {
+      padding: 30px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    section:first-of-type { border-top: 0; }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.5rem;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 24px 0 8px;
+      font-size: 1.08rem;
+    }
+
+    p, li { margin: 0 0 0.85rem; }
+
+    ul, ol {
+      margin: 0 0 1rem;
+      padding-left: 1.25rem;
+    }
+
+    .note {
+      padding: 16px 18px;
+      border: 1px solid color-mix(in srgb, var(--teal) 40%, var(--line));
+      border-radius: 7px;
+      background: color-mix(in srgb, var(--teal) 9%, var(--surface));
+    }
+
+    .warning {
+      border-color: color-mix(in srgb, var(--yellow) 55%, var(--line));
+      background: color-mix(in srgb, var(--yellow) 11%, var(--surface));
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .contact-grid div {
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--surface);
+    }
+
+    .contact-grid strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .footer {
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 760px) {
+      .nav { padding: 0 18px; }
+      .nav-links { gap: 12px; font-size: 0.88rem; }
+      main { padding: 38px 20px 56px; }
+      .hero { grid-template-columns: 76px minmax(0, 1fr); gap: 18px; }
+      .hero img { width: 76px; height: 76px; border-radius: 16px; }
+      .quick-links,
+      .contact-grid { grid-template-columns: 1fr; }
+      .quick-link { min-height: 0; }
+    }
+
+    @media (max-width: 480px) {
+      .brand span { display: none; }
+      .hero { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="../">
+        <img src="../assets/app-icon.png" alt="Decibel Pro app icon">
+        <span>Decibel Pro</span>
+      </a>
+      <div class="nav-links">
+        <a href="../">Overview</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <img src="../assets/app-icon.png" alt="Decibel Pro app icon">
+      <div>
+        <h1>Support</h1>
+        <p class="summary">Help with measurements, permissions, recordings, calibration, and the sound-level camera.</p>
+      </div>
+    </div>
+
+    <div class="quick-links" aria-label="Support shortcuts">
+      <a class="quick-link" href="#getting-started">
+        <strong>Getting started</strong>
+        <span>Microphone access and your first measurement.</span>
+      </a>
+      <a class="quick-link" href="#troubleshooting">
+        <strong>Troubleshooting</strong>
+        <span>Readings, background sessions, recordings, and camera access.</span>
+      </a>
+      <a class="quick-link" href="#contact">
+        <strong>Contact</strong>
+        <span>Email support with device and app details.</span>
+      </a>
+    </div>
+
+    <section id="getting-started">
+      <h2>Getting started</h2>
+      <ol>
+        <li>Open Decibel Pro and select Measure.</li>
+        <li>Tap Start Measurement and allow microphone access when prompted.</li>
+        <li>Keep the iPhone microphone uncovered and place the device in a stable position.</li>
+        <li>Choose a scene such as Home, Office, Commute, or Concert to label the session.</li>
+        <li>Tap Stop when finished. The session and its local recording will appear in History.</li>
+      </ol>
+      <p class="note">
+        Measurements save a compressed field recording on your iPhone by default. Analysis, history, and recordings are not uploaded automatically.
+      </p>
+    </section>
+
+    <section id="troubleshooting">
+      <h2>Troubleshooting</h2>
+
+      <h3>Microphone access is denied</h3>
+      <p>
+        Open the iOS Settings app, find Decibel Pro, and enable Microphone access. Return to the app and start the measurement again.
+      </p>
+
+      <h3>The reading seems too low, too high, or differs from another app</h3>
+      <ul>
+        <li>Make sure a case, hand, or surface is not covering the iPhone microphones.</li>
+        <li>Keep the iPhone and comparison device together, with the same orientation and distance from the sound source.</li>
+        <li>Compare average readings in a steady sound field rather than rapidly changing current values.</li>
+        <li>Different iPhone models, microphone paths, response weighting, and app reference offsets can produce different results.</li>
+      </ul>
+      <p class="warning note">
+        Use Advanced Calibration only with a trusted, calibrated external sound level meter. Consumer apps are not a reliable calibration reference for one another.
+      </p>
+
+      <h3>Measurement pauses after switching apps or locking the iPhone</h3>
+      <p>
+        In Decibel Pro Settings, enable Background Measurement &amp; Recording before starting the session. Phone calls and other audio interruptions may still pause measurement; return to the app to continue.
+      </p>
+
+      <h3>A recording is missing or will not play</h3>
+      <p>
+        Recordings are stored locally with their measurement. If a measurement is deleted, its recording is deleted too. Check available device storage and complete a new measurement to test recording again.
+      </p>
+
+      <h3>The camera or watermarked media is unavailable</h3>
+      <p>
+        Enable Camera and Microphone access for capture, and allow Decibel Pro to add media to Photos. These permissions are managed in iOS Settings. The app creates media only when you take a photo or record a video.
+      </p>
+    </section>
+
+    <section id="faq">
+      <h2>FAQ</h2>
+
+      <h3>Can Decibel Pro replace a professional sound level meter?</h3>
+      <p>
+        No. Readings are consumer-grade estimates affected by the iPhone model, microphone condition, case, placement, and environment. Do not use them for occupational certification, enforcement, engineering acceptance, medical diagnosis, or legal evidence.
+      </p>
+
+      <h3>What do Fast and LAeq mean?</h3>
+      <p>
+        The current value uses a Fast time response so it can follow changing sound. LAeq is an energy-average A-weighted level over the measured session and is usually more stable for comparisons.
+      </p>
+
+      <h3>How does exposure guidance work?</h3>
+      <p>
+        The app uses a reference model of 8 hours at 85 dBA, with suggested duration halved for each 3 dB increase. It is general hearing-protection guidance, not an occupational exposure determination.
+      </p>
+
+      <h3>Does Decibel Pro upload recordings, photos, or videos?</h3>
+      <p>
+        No automatic content upload is built into the app. Measurement analysis and recordings stay on the device. Watermarked photos and videos are saved to the system photo library when you capture them.
+      </p>
+
+      <h3>How do I delete my data?</h3>
+      <p>
+        Delete an individual measurement from History, or use Delete All Measurement Data in Settings. Associated recordings are deleted with the measurement data.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact support</h2>
+      <p>
+        Email <a href="mailto:qiuzhifei521@gmail.com">qiuzhifei521@gmail.com</a>. Include the details below and a short description of what happened. Do not attach private recordings unless you intentionally choose to share them.
+      </p>
+      <div class="contact-grid">
+        <div>
+          <strong>Device details</strong>
+          iPhone model and iOS version
+        </div>
+        <div>
+          <strong>App details</strong>
+          Decibel Pro version and build number
+        </div>
+        <div>
+          <strong>Measurement context</strong>
+          Sound source, placement, case, and comparison method
+        </div>
+        <div>
+          <strong>Issue evidence</strong>
+          Steps to reproduce and a screenshot, if useful
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 Zhifei Qiu. Decibel Pro. <a href="../">Product overview</a></p>
+    </footer>
+  </main>
+</body>
+</html>
