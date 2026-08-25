@@ -173,6 +173,7 @@
       <div class="nav-links">
         <a href="../">Overview</a>
         <a href="../support/">Support</a>
+        <a href="../terms/">Terms</a>
       </div>
     </nav>
   </header>
@@ -182,13 +183,14 @@
     <p class="meta">
       iTuner Pro<br>
       Effective date: June 21, 2026<br>
-      Last updated: June 21, 2026
+      Last updated: August 25, 2026
     </p>
 
     <p class="summary">
       iTuner Pro is designed to work locally on your device. We do not require an account,
       do not show advertising, do not track you across apps or websites, and do not upload
-      microphone audio or tuning activity to our servers.
+      microphone audio or tuning activity to our servers. We use Firebase Analytics to understand
+      general app usage and Apple services to process purchases and subscriptions.
     </p>
 
     <section>
@@ -230,15 +232,28 @@
             <td>Show recent tuning activity or local summaries.</td>
             <td>Stored locally on your device and not sent to us.</td>
           </tr>
+          <tr>
+            <td>App usage and device information</td>
+            <td>Understand feature usage, app reliability, and general usage trends.</td>
+            <td>Processed by Google Firebase Analytics. This may include an app-instance identifier, app interactions, app and device characteristics, language, approximate location derived from network information, and diagnostic information.</td>
+          </tr>
+          <tr>
+            <td>Subscription and transaction information</td>
+            <td>Offer subscriptions, verify purchases, unlock Pro features, and restore purchases.</td>
+            <td>Payments are processed by Apple. The app receives StoreKit transaction and entitlement information, such as the product identifier, transaction status, purchase or expiration date, and revocation status.</td>
+          </tr>
         </tbody>
       </table>
     </section>
 
     <section>
-      <h2>Information we collect</h2>
+      <h2>Analytics and diagnostics</h2>
       <p>
-        We do not operate a user account system for iTuner Pro and we do not collect personal data
-        from the app for advertising, analytics, tracking, or profiling.
+        We do not operate a user account system for iTuner Pro. The iPhone app uses
+        <a href="https://firebase.google.com/support/privacy">Firebase Analytics</a>, provided by Google,
+        to collect aggregated usage and diagnostic information. We use this information to understand
+        how the app is used, identify reliability issues, and improve features. We do not use Firebase
+        Analytics for third-party advertising or to track you across apps and websites.
       </p>
       <p>
         If you contact us for support by email, we will receive the information you choose to send,
@@ -250,17 +265,33 @@
     <section>
       <h2>Tracking and advertising</h2>
       <p>
-        iTuner Pro does not use third-party advertising SDKs, does not sell personal information,
-        and does not track you across apps or websites owned by other companies.
+        iTuner Pro does not show advertising, does not use third-party advertising SDKs, does not sell
+        personal information, and does not track you across apps or websites owned by other companies.
       </p>
     </section>
 
     <section>
       <h2>Data sharing</h2>
       <p>
-        We do not share app data with advertisers, data brokers, or analytics providers.
-        We may disclose information only if required by law or if necessary to protect our rights,
-        users, or the security of the app.
+        App usage and diagnostic information is processed by Google as our analytics provider.
+        Subscription purchases and related transaction information are processed by Apple.
+        We do not share app data with advertisers or data brokers. We may disclose information only
+        if required by law or if necessary to protect our rights, users, or the security of the app.
+      </p>
+    </section>
+
+    <section>
+      <h2>Purchases and subscriptions</h2>
+      <p>
+        iTuner Pro offers auto-renewable subscriptions through Apple's in-app purchase system.
+        Apple processes your payment, billing account, refunds, and subscription management under
+        <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. We do not receive
+        your full payment card or bank account details.
+      </p>
+      <p>
+        The app uses StoreKit transaction and entitlement information only to display available products,
+        complete and restore purchases, and determine whether Pro features should be available. Subscription
+        conditions are described in the <a href="../terms/">iTuner Pro Terms of Use</a>.
       </p>
     </section>
 
@@ -282,6 +313,13 @@
       <p>
         Support emails are retained only as long as reasonably needed to respond to your request,
         maintain records, and improve app quality.
+      </p>
+      <p>
+        Firebase Analytics information is retained according to our configured Google Analytics retention
+        settings and Google's applicable policies. You can stop future analytics collection by deleting the
+        app. To make a privacy or deletion request, contact us using the address below. Because iTuner Pro does
+        not have user accounts, we may not be able to associate an email request with analytics information
+        identified only by an app-instance identifier.
       </p>
     </section>
 
@@ -320,7 +358,7 @@
     </section>
 
     <footer class="footer">
-      <p>&copy; 2026 Zhifei Qiu. iTuner Pro.</p>
+      <p>&copy; 2026 Zhifei Qiu. iTuner Pro. <a href="../terms/">Terms of Use</a></p>
     </footer>
   </main>
 </body>
